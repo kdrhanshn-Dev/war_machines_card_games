@@ -1,5 +1,7 @@
 # Savaş Makineleri Kart Oyunu
 
+[![CI](https://github.com/kdrhanshn-Dev/war_machines_card_games/actions/workflows/ci.yml/badge.svg)](https://github.com/kdrhanshn-Dev/war_machines_card_games/actions/workflows/ci.yml)
+
 Java (Swing) ile geliştirilen, sınıf avantajlarına dayalı sıra tabanlı bir **kart savaşı** oyunudur. Oyuncu ve bilgisayar her turda **3’er kart** yerleştirir; eşleşen kartlar **çift yönlü** saldırı yapar. Öldürülen karta göre **seviye puanı** ve **skor** kazanılır; oyun sonunda en yüksek skor kazanır (eşitlikte yaşayan kartların **toplam dayanıklılık farkı** kazanana eklenir).
 
 ---
