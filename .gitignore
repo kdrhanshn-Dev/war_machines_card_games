@@ -1,38 +1,30 @@
+# Build
 target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
-
-### IntelliJ IDEA ###
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
-*.iws
-*.iml
-*.ipr
-
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
 build/
-!**/src/main/**/build/
-!**/src/test/**/build/
+!.mvn/wrapper/maven-wrapper.jar
 
-### VS Code ###
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
 .vscode/
+.settings/
+.classpath
+.project
 
-### Mac OS ###
+# OS
 .DS_Store
+Thumbs.db
+
+# Runtime çıktısı (oyun logu)
+sonuc.txt
+
+# Word geçici dosyaları ve proje raporları (repoya girmemeli)
+~$*
+*.docx
+*.pdf
+
+# Kök dizindeki dağınık ekran görüntüleri (docs/ altındakiler hariç)
+/Ekran Resmi*.png
+/game2.png

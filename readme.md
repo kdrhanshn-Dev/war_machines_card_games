@@ -34,12 +34,14 @@ Java (Swing) ile geliştirilen, sınıf avantajlarına dayalı sıra tabanlı bi
 ---
 
 ## Ekran Görüntüleri
-> `Files/` klasöründeki görsellere ek olarak, aşağıdaki görselleri repo’ya ekleyip burada referanslayabilirsiniz.
 
-- **Menü** — Oyuncu adı, toplam tur sayısı, başlangıç seviye (varsayılan ayarla):
-  
-- **Oyun Alanı** — Üst sıra bilgisayar, alt sıra oyuncu; sürükle‑bırak; HAZIR butonu; kart üstü istatistikler:
-  
+**Menü** — Oyuncu adı, toplam tur sayısı ve başlangıç seviyesi seçimi:
+
+![Menü ekranı](docs/menu.png)
+
+**Oyun Alanı** — Üst sıra bilgisayar, alt sıra oyuncu; sürükle‑bırak; HAZIR butonu; kart üstü istatistikler:
+
+![Oyun alanı](docs/gameplay.png)
 
 ---
 
@@ -124,8 +126,11 @@ java -jar dist/savas-makineleri.jar
 - **Polimorfizm**: Kartların `DurumGuncelle(...)` ve `altsinif()` farklı davranır; saldırı hesabı dinamik tür ile avantaj uygular.
 - **Katmanlar**: `Oyun` (controller), `GamePanel/Menu/Frame` (UI), `SavasAraclari*` (domain), `sonuc.txt` (log).
 
-### UML
-Ayrıntılı UML (sınıf + sequence) için repo’daki `docs/uml.puml` dosyasına bakınız (veya PlantUML bloklarını kullanın).
+### UML Sınıf Diyagramı
+
+![UML sınıf diyagramı](docs/class-diagram.png)
+
+`SavasAraclari` soyut tabanından `HavaSinifi`, `KaraSinifi`, `DenizSinifi` ara sınıfları, onlardan da somut kart tipleri (`Ucak`, `Siha`, `Obus`, `KFS`, `Firkateyn`, `Sida`) türetilir. `Oyun` denetleyici; `GamePanel`, `Menu` ve `Frame` arayüz katmanını oluşturur.
 
 ---
 
